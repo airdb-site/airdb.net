@@ -967,3 +967,10 @@ main.shell {
   flex-wrap: wrap;
   gap: 12px 24px;
 }
+
+.home-hero .hero-body { text-wrap: pretty; }
+.home-hero .hero-actions a { min-height: 44px; }
+.home-hero .hero-photo-main img { object-fit: cover; width: 100%; height: 100%; }
+@media (max-width: 480px) {
+  .home-hero .hero-copy h1 { text-wrap: balance; line-height: 1.22; }
+}

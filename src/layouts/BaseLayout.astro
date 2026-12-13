@@ -55,13 +55,29 @@ function isActive(url?: string) {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta property="og:image" content={new URL("/images/brand/hero-device.jpg", Astro.site)} />
+    <meta property="og:image" content={new URL("/social-card.png", Astro.site)} />
     <meta property="og:title" content={title} />
     {description && <meta property="og:description" content={description} />}
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
-    <link rel="canonical" href={canonical} />
+    {Astro.url.pathname === "/404/" ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <link rel="icon" href="/favicon.ico" />
+
+    <meta name="theme-color" content="#faf8ef" />
+    <meta property="og:site_name" content="airdb 技术公益" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:image" content="https://airdb.net/social-card.png" />
+    <meta property="og:image:alt" content="airdb.net · 用技术的力量创造更公平的世界" />
+    {Astro.url.pathname === "/zh/" && (
+      <script type="application/ld+json" set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        name: "airdb 技术公益",
+        url: "https://airdb.net/zh/"
+      })} />
+    )}
   </head>
   <body>
     <a class="skip-content" href="#main-content">{htmlLang === "zh-CN" ? "跳至正文" : "Skip to content"}</a>
