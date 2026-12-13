@@ -35,7 +35,7 @@ export const LANGUAGE_META: Record<string, LanguageMeta> = {
     footerTitle: "用技术把好事做长久",
     footerCopy: "持续为公益组织提供长期稳定的数字化支持。",
     copyrightLabel: "©2026 airdb 保留所有权利",
-    filingLabel: "陕ICP备2022002988号-1",
+    filingLabel: "",
     filingUrl: "https://beian.miit.gov.cn/",
   },
   cc: {
@@ -53,7 +53,7 @@ export const LANGUAGE_META: Record<string, LanguageMeta> = {
     footerTitle: "Designing practical technology for social good",
     footerCopy: "Airdb combines product thinking, engineering, operations, and digital systems to support public-interest initiatives with clarity and continuity.",
     copyrightLabel: "©2026 airdb. All rights reserved.",
-    filingLabel: "Shaanxi ICP 2022002988-1",
+    filingLabel: "",
     filingUrl: "https://beian.miit.gov.cn/",
   },
 };

@@ -13,7 +13,6 @@ export type HomeContent = {
   capabilities: Array<{ key: string; title: string; copy: string }>;
   stories: Array<{ eyebrow: string; title: string; copy: string; cta?: string; url?: string; image: string; tone?: "light" | "dark" }>;
   footerIntro: string;
-  filingLabel: string;
   footerColumns: Array<{ title: string; items: Array<{ name: string; url: string }> }>;
 };
 
@@ -61,7 +60,6 @@ export const HOME_CONTENT: Record<string, HomeContent> = {
       },
     ],
     footerIntro: "airdb 是一个技术公益团队，致力于通过数据、软件与协作，支持社会组织与社区解决复杂的社会与环境挑战。",
-    filingLabel: "陕ICP备2022002988号-1",
     footerColumns: [
       { title: "了解我们", items: [{ name: "团队介绍", url: "/zh/about/intro/" }, { name: "团队协作", url: "/zh/about/teamwork/" }] },
       { title: "资料", items: [{ name: "公益项目", url: "/zh/showcase/" }, { name: "历史资讯", url: "/zh/news/" }, { name: "安全建议", url: "/zh/about/security/" }] },
@@ -109,7 +107,6 @@ export const HOME_CONTENT: Record<string, HomeContent> = {
       },
     ],
     footerIntro: "airdb is a technology-for-good team using data, software, and collaboration to help communities solve complex social and environmental challenges.",
-    filingLabel: "Shaanxi ICP 2022002988-1",
     footerColumns: [
       { title: "Explore", items: [{ name: "About", url: "/cc/about/" }, { name: "Resources", url: "/cc/post/" }] },
       { title: "Participate", items: [{ name: "Contact", url: "/cc/contact/" }, { name: "GitHub", url: "https://github.com/airdb" }] },
