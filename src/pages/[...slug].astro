@@ -74,10 +74,10 @@ const iconMap: Record<string, string> = {
           <h1>{homeContent.heroTitle}</h1>
           <p class="hero-body">{homeContent.heroBody}</p>
           <div class="hero-actions">
-            <a class="button-link" href={homeContent.nav[1]?.url ?? languageMeta.homePath}>
+            <a class="button-link" href={homeContent.primaryHref}>
               {homeContent.primaryAction}
             </a>
-            <a class="button-secondary" href={homeContent.nav[2]?.url ?? languageMeta.homePath}>
+            <a class="button-secondary" href={homeContent.secondaryHref}>
               {homeContent.secondaryAction}
             </a>
           </div>
@@ -85,7 +85,7 @@ const iconMap: Record<string, string> = {
 
         <div class="hero-collage hero-collage-clean">
           <div class="hero-photo hero-photo-main">
-            <img src="/images/brand/hero-device.jpg" alt="" loading="eager" />
+            <img src="/images/brand/hero-device.jpg" alt="" loading="eager" fetchpriority="high" />
           </div>
           <div class="hero-focus-card">
             <h2>{homeContent.focusTitle}</h2>

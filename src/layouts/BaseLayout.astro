@@ -55,6 +55,7 @@ function isActive(url?: string) {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta property="og:image" content={new URL("/images/brand/hero-device.jpg", Astro.site)} />
     <meta property="og:title" content={title} />
     {description && <meta property="og:description" content={description} />}
     <meta property="og:type" content="website" />
@@ -63,6 +64,7 @@ function isActive(url?: string) {
     <link rel="icon" href="/favicon.ico" />
   </head>
   <body>
+    <a class="skip-content" href="#main-content">{htmlLang === "zh-CN" ? "跳至正文" : "Skip to content"}</a>
     <div class="page-orbit page-orbit-left"></div>
     <div class="page-orbit page-orbit-right"></div>
     <header class="site-header">
@@ -94,7 +96,7 @@ function isActive(url?: string) {
       </div>
     </header>
 
-    <main class:list={["shell", sidebarNav.length > 0 && "with-sidebar"]}>
+    <main id="main-content" tabindex="-1" class:list={["shell", sidebarNav.length > 0 && "with-sidebar"]}>
       {sidebarNav.length > 0 && (
         <aside class="sidebar">
           <div class="sidebar-panel">
@@ -139,3 +141,7 @@ function isActive(url?: string) {
     </footer>
   </body>
 </html>
+<style>
+.skip-content { position:fixed; z-index:999; top:0; left:1rem; padding:1rem; background:white; color:#123; transform:translateY(-110%); }
+.skip-content:focus { transform:none; }
+</style>

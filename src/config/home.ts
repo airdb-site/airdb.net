@@ -3,6 +3,8 @@ export type HomeContent = {
   languageLabel: string;
   heroTitle: string;
   heroBody: string;
+  primaryHref: string;
+  secondaryHref: string;
   primaryAction: string;
   secondaryAction: string;
   focusTitle: string;
@@ -26,8 +28,10 @@ export const HOME_CONTENT: Record<string, HomeContent> = {
     ],
     languageLabel: "中文 / EN",
     heroTitle: "用技术的力量\n创造更公平的世界",
-    heroBody: "airdb 通过数据、软件与协作，帮助非营利组织与社区更有效地解决迫切的社会问题，让每一份善意都产生更大的影响。",
-    primaryAction: "了解我们的工作",
+    heroBody: "airdb 关注公益寻人、救援与助农。了解社区项目，或用你的开发、数据和文档技能参与公益协作。",
+    primaryHref: "/zh/about/contribute/",
+    secondaryHref: "/zh/showcase/",
+    primaryAction: "了解如何参与",
     secondaryAction: "查看公益项目",
     focusTitle: "我们关注",
     focusItems: ["公益寻人", "公益救援", "公益助农"],
@@ -72,7 +76,9 @@ export const HOME_CONTENT: Record<string, HomeContent> = {
     ],
     languageLabel: "中文 / EN",
     heroTitle: "Using technology\nto build a fairer world",
-    heroBody: "airdb combines data, software, and collaboration to help nonprofits and communities respond to urgent social challenges with greater clarity and impact.",
+    heroBody: "Explore community work on missing persons, rescue and agriculture. Contribute code, data skills or documentation to public-interest projects.",
+    primaryHref: "/cc/post/",
+    secondaryHref: "/cc/contact/",
     primaryAction: "Explore resources",
     secondaryAction: "Contact and contribute",
     focusTitle: "What we focus on",
